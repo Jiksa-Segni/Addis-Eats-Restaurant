@@ -3,8 +3,6 @@
 A responsive restaurant and food-ordering web application for exploring an Ethiopian-inspired menu, managing a shopping cart, placing demo orders, and administering dishes and orders.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://addis-eats-restaurant.vercel.app/)
-![React](https://img.shields.io/badge/React-18-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
 ## Overview
 
